@@ -1,0 +1,12 @@
+Enoncé : 
+Add User
+Lister tous les Users
+Rechercher  un User par id
+Modifier  un  User
+Supprimer un User
+Quitter
+
+NB : 
+Un user(id,nom, prenom,email)
+Les Users sont stockés dans un Tableau
+
